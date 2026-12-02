@@ -105,6 +105,8 @@ const ProjectsSection = () => {
                     <a
                       href={project.github}
                       target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`View ${project.title} on GitHub`}
                       className="text-foreground/80 hover:text-primary transition-colors duration-300"
                     >
                       <Github size={20} />
@@ -120,6 +122,7 @@ const ProjectsSection = () => {
           <a
             className="cosmic-button w-fit flex items-center mx-auto gap-2"
             target="_blank"
+            rel="noopener noreferrer"
             href="https://github.com/Dabeztt"
           >
             Check My Github <ArrowRight size={16} />

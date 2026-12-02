@@ -30,7 +30,7 @@ const ContactSection = () => {
               <div>
                 <h4 className="font-medium">Email</h4>
                 <a
-                  href="mailto:phadat1495@gmail.com"
+                  href="mailto:phatdat1495@gmail.com"
                   className="text-muted-foreground hover:text-primary transition-colors"
                 >
                   phatdat1495@gmail.com

@@ -1,7 +1,8 @@
 {
   "name": "portfolio",
+  "description": "Personal developer portfolio of Bui Phat Dat built with React, Vite, and Tailwind CSS.",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -10,9 +11,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@radix-ui/react-toast": "^1.2.14",
     "@tailwindcss/vite": "^4.1.8",
-    "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "lucide-react": "^0.513.0",
     "react": "^19.1.0",
